@@ -1,0 +1,8 @@
+build/
+*.gba
+*.elf
+*.sav
+*.srm
+*.o
+*.d
+.DS_Store
